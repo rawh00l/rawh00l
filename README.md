@@ -54,6 +54,12 @@ I am a **Final Year Data Science Student** at the **University of Allahabad (AU)
 
 ---
 
+### 🚀 Featured Project: MLPocr
+- **Web OCR Studio:** [https://rahool.me](https://rahool.me) — Free client-side PDF & Print OCR (Image to Text, Handwriting to Text, PDF Extractor, Screenshot OCR)
+- **Desktop & Mobile Suite:** [github.com/rawh00l/multi-page-screen-ocr](https://github.com/rawh00l/multi-page-screen-ocr) — Windows & Android batch OCR utilities
+
+---
+
 ### 📊 Real-Time GitHub Analytics
 
 <p align="center">
